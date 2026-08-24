@@ -1,4 +1,8 @@
 # vllm-hidden-states-extractor
+
+> [!WARNING]
+> The approach described in this repo was merged directly into vLLM in https://github.com/vllm-project/vllm/pull/33736. For usage examples see https://docs.vllm.ai/en/latest/features/speculative_decoding/extract_hidden_states/. This repo was intended as a proof of concept only and is not maintained. 
+
 PoC Plugin for extracting hidden states from vLLM.
 
 ![Diagram showing the overall flow of the PoC](./assets/plugin-flow.png)
